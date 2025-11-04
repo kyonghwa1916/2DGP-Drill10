@@ -5,7 +5,6 @@ import game_world
 import game_framework
 
 PIXEL_PER_METER = (1.0 / 0.01)  # 1pixel = 1cm, 1m = 33.33 pixel => 새의 크기 : 가로 10CM, 세로 8CM
-GRAVITY = 9.8  # 중력 가속도 (m/s²)
 
 TIME_PER_ACTION = 1
 ACTION_PER_TIME = 1.0 / TIME_PER_ACTION
