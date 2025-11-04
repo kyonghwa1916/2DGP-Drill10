@@ -7,7 +7,9 @@ GRAVITY = 9.8  # 중력 가속도 (m/s²)
 
 class Bird:
 
-    def __init__(self, x = 400, y = 300,  throwin_speed = 15, throwin_angle = 45):
+    image = None
+
+    def __init__(self, x = 400, y = 300):
 
         if self.image == None:
             self.image = load_image('bird_animation.png')
@@ -18,7 +20,7 @@ class Bird:
 
     def update(self):
         # 위치 업데이트
-        self.x += self.xv * game_framework.frame_time * PIXEL_PER_METER
+        self.x += game_framework.frame_time * PIXEL_PER_METER
         # 지면 충돌 처리
         if self.y < 60:
             game_world.remove_object(self)
