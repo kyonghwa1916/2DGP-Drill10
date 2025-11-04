@@ -9,8 +9,8 @@ class Bird:
 
     def __init__(self, x = 400, y = 300,  throwin_speed = 15, throwin_angle = 45):
 
-        if Bird.image == None:
-            Bird.image = load_image('bird_animation.png')
+        if self.image == None:
+            self.image = load_image('bird_animation.png')
         self.x, self.y = x, y
 
     def draw(self):
